@@ -1,0 +1,116 @@
+                                                                                 local v0=loadstring(  
+                                                                        game:HttpGet("https://sirius.menu/rayfield"))() 
+                                                                    ;local v1=game:GetService("RunService");local v2=game:        
+                                                                GetService("Players");local v3=game:GetService("Workspace");local v4=   
+                                                            game:GetService("UserInputService");local v5=v2.LocalPlayer;local v6=v3.      
+                                                          CurrentCamera;local v7=v5:GetMouse();local v8=100;local v9=false;local v10=false; 
+                                                        local v11=0.065 -0 ;local v12=1047.05 -(67 + 980) ;local v13=false;local v14=false;   
+                                                      local v15=false;local v16=false;local v17=1474 -(1329 + 145) ;local v18=971.005 -(140 +   
+                                                    831) ;local v19=Color3.fromRGB(255,1850 -(1409 + 441) ,718 -(15 + 703) );local v20=Color3.    
+                                                  fromRGB(0 + 0 ,693 -(262 + 176) ,1721 -(345 + 1376) );local v21=false;local v22=nil;local v23=nil 
+                                                  ;local v24=false;local v25=nil;local v26=v0:CreateWindow({Name="▶ RalledHub ◀",LoadingTitle=        
+                                                "Loading",LoadingSubtitle="By Jakaiop",ConfigurationSaving={Enabled=true,FolderName="RalledHub",        
+                                                FileName="Config"}});local v27=v26:CreateTab("Aimbot 🎯");local v28=Drawing.new("Circle");v28.Thickness=2 
+                                              ;v28.Filled=false;v28.Radius=v8;v28.Visible=false;v28.Color=v19;local v34=nil;local v35=RaycastParams.new();  
+                                              v35.FilterType=Enum.RaycastFilterType.Blacklist;v35.IgnoreWater=true;local function v39(v52) local v53=688 -( 
+                                            198 + 490) ;local v54;local v55;while true do local v99=0 -0 ;while true do if (v99==1) then if (v53==(2 -1))     
+                                            then v35.FilterDescendantsInstances={v5.Character,v52};v55=v3:Raycast(v6.CFrame.Position,v54.Position-v6.CFrame.    
+                                          Position ,v35);v53=3 -1 ;end break;end if (v99==(1262 -(1091 + 171))) then if (v53==(0 + 0)) then v54=v52:              
+                                          FindFirstChild("Head");if  not v54 then return true;end v53=3 -2 ;end if (v53==(6 -4)) then return v55~=nil ;end v99=1;   
+                                          end end end end local function v40() local v56=374 -(123 + 251) ;local v57;local v58;local v59;while true do if (v56==(4 -3 
+                                          )) then v59=nil;while true do if (v57==1) then local v146=0;while true do if (v146==(698 -(208 + 490))) then for v199,v200  
+                                        in pairs(v2:GetPlayers()) do if ((v200~=v5) and v200.Character and v200.Character:FindFirstChild("Head")) then if (v15 and (    
+                                        v200.Team==v5.Team)) then continue;end local v206,v207=v6:            --[[==============================]]WorldToViewportPoint(   
+                                        v200.Character.Head.Position);if v207 then local v220=(     --[[============================================]]Vector2.new(v7.X,v7 
+                                        .Y) -Vector2.new(v206.X,v206.Y)).Magnitude;if (v220<v59 --[[======================================================]]) then if ( not 
+                                       v13 or  not v39(v200.Character)) then local v240=0 + --[[==========================================================]] 0 ;local v241;   
+                                      while true do if (v240==0) then v241=0 + 0 ;while   --[[==============================================================]]true do if (    
+                                      v241==(836 -(660 + 176))) then v59=v220;v58=v200;   --[[================================================================]]break;end end   
+                                      break;end end end end end end end return v58;end    --[[==================================================================]]end end if (  
+                                      v57==(0 + 0)) then if v34 then return v34;end v58,  --[[==================================================================]]v59=nil,v8;v57=   
+                                    203 -(14 + 188) ;end end break;end if (v56==(675 -(   --[[====================================================================]]534 + 141)))  
+                    then v57=0 + 0 ;v58=nil;v56=1 + 0 ;end end end local function v41(v60 --[[====================================================================]]) local v61=v60 
+              .Character:FindFirstChild("HumanoidRootPart");if  not v61 then return v60.  --[[======================================================================]]Character.    
+            Head.Position;end return v60.Character.Head.Position + (v61.Velocity * v11) ; --[[======================================================================]]end v1.       
+          RenderStepped:Connect(function() local v62=0 + 0 ;while true do if (v62==2)     --[[======================================================================]]then if (v9   
+        and v34) then v6.CFrame=v6.CFrame:Lerp(CFrame.new(v6.CFrame.Position,v41(v34)),(1 --[[======================================================================]] -0) -v12 );  
+        end break;end if (v62==1) then v28.Position=Vector2.new(v7.X,v7.Y + 36 );if v16   --[[======================================================================]]then v17=(v17 
+       + v18)%(1 -0) ;v28.Color=Color3.fromHSV(v17,1,1);else v28.Color=(v9 and v20) or    --[[======================================================================]]v19 ;end v62= 
+      5 -3 ;end if (v62==0) then if  not v10 then v28.Visible=false;v34=nil;return;end v28. --[[==================================================================]]Visible=true;   
+      v62=1 + 0 ;end end end);v27:CreateToggle({Name="Aimbot",CurrentValue=false,Callback=  --[[================================================================]]function(v63)     
+    local v64=0 + 0 ;while true do if (v64==1) then if  not v63 then v34=nil;end break;end  --[[==============================================================]]if ((396 -(115 +  
+    281))==v64) then v10=v63;v28.Visible=v63;v64=2 -1 ;end end end});v27:CreateKeybind({Name= --[[==========================================================]]"Toggle Aim",       
+    CurrentKeybind="Q",HoldToInteract=false,Callback=function() if v10 then if v9 then v9=false --[[====================================================]];v34=nil;else local     
+    v118=0 + 0 ;while true do if (v118==0) then v34=v40();v9=true;break;end end end end end});v27 --[[==============================================]]:CreateSlider({Name="FOV" 
+    ,Range={0 -0 ,1867 -(550 + 317) },CurrentValue=v8,Callback=function(v65) local v66=0 -0 ;while    --[[====================================]]true do if (v66==(0 -0)) then 
+     v8=v65;v28.Radius=v65;break;end end end});v27:CreateSlider({Name="Smoothing",Range={285 -(134 + 151) --[[========================]] ,100},Increment=1666 -(970 + 695) ,  
+    CurrentValue=9 -4 ,Callback=function(v67) v12=(1991 -(582 + 1408)) -(v67/100) ;end});v27:CreateSlider({Name="Prediction",Range={0 -0 ,0.2 -0 },Increment=0.001,         
+  CurrentValue=0.065,Callback=function(v68) v11=v68;end});v27:CreateToggle({Name="Wall Check",Callback=function(v69) v13=v69;end});v27:CreateToggle({Name="Sticky Aim",   
+  Callback=function(v70) v14=v70;end});v27:CreateToggle({Name="Team Check",Callback=function(v71) v15=v71;end});v27:CreateToggle({Name="Rainbow FOV",Callback=function( 
+  v72) v16=v72;end});local v42=v26:CreateTab("Visuals 👁️");_G.ESP_Enabled=false;_G.ESP_Box=false;_G.ESP_Skeleton=false;_G.ESP_Health=false;_G.ESP_Name=false;_G.         
+  ESP_Tracers=false;v42:CreateToggle({Name="Enable ESP",Callback=function(v73) _G.ESP_Enabled=v73;end});v42:CreateToggle({Name="Box ESP",Callback=function(v74) _G.       
+  ESP_Box=v74;end});v42:CreateToggle({Name="Skeleton ESP",Callback=function(v75) _G.ESP_Skeleton=v75;end});v42:CreateToggle({Name="Health Bar",Callback=function(v76) _G. 
+  ESP_Health=v76;end});v42:CreateToggle({Name="Name ESP",Callback=function(v77) _G.ESP_Name=v77;end});v42:CreateToggle({Name="Tracers",Callback=function(v78) _G.         
+  ESP_Tracers=v78;end});local v43={{"Head","UpperTorso"},{"UpperTorso","LowerTorso"},{"UpperTorso","LeftUpperArm"},{"LeftUpperArm","LeftLowerArm"},{"UpperTorso",         
+  "RightUpperArm"},{"RightUpperArm","RightLowerArm"},{"LowerTorso","LeftUpperLeg"},{"LeftUpperLeg","LeftLowerLeg"},{"LowerTorso","RightUpperLeg"},{"RightUpperLeg",       
+  "RightLowerLeg"}};local v44={};local function v45(v79) local v80=0;local v81;local v82;local v83;local v84;local v85;while true do if (v80==(1586 -(1535 + 46))) then   
+  v1.RenderStepped:Connect(function() if ( not _G.ESP_Enabled or  not v79.Character or  not v79.Character:FindFirstChild("HumanoidRootPart") or  not v79.Character:       
+  FindFirstChild("Head")) then local v147=0 + 0 ;while true do if (v147==1) then v83.Visible=false;v84.Visible=false;v147=2;end if ((0 + 0)==v147) then v81.Visible=false 
+  ;v82.Visible=false;v147=561 -(306 + 254) ;end if (2==v147) then for v201,v202 in v85 do v202.Visible=false;end return;end end end local v119=v79.Character.               
+  HumanoidRootPart;local v120=v79.Character:FindFirstChild("Humanoid");local v121=v79.Character.Head;local v122,v123=v6:WorldToViewportPoint(v121.Position);local v124,v125 
+  =v6:WorldToViewportPoint(v119.Position);if ( not v123 and  not v125) then local v148=0 + 0 ;local v149;while true do if (v148==0) then v149=0;while true do if (v149==(1  
+  -0)) then v83.Visible=false;v84.Visible=false;v149=1469 -(899 + 568) ;end if (v149==(2 + 0)) then for v213,v214 in v85 do v214.Visible=false;end return;end if (v149==(0  
+  -0)) then v81.Visible=false;v82.Visible=false;v149=604 -(268 + 335) ;end end break;end end end local v126=math.abs(v124.Y-v122.Y ) * (292.4 -(60 + 230)) ;local v127=v126 
+   * (572.7 -(426 + 146)) ;local v128=v122.X;local v129=v122.Y-(v126 * (0.15 + 0)) ;local v130=Color3.fromRGB(1711 -(282 + 1174) ,1066 -(569 + 242) ,734 -479 );if _G.      
+  ESP_Box then local v150=0;while true do if (v150==(1 + 0)) then v81.Color=v130;v81.Visible=true;break;end if (v150==(1024 -(706 + 318))) then v81.Size=Vector2.new(v127,  
+  v126);v81.Position=Vector2.new(v128-(v127/(1253 -(721 + 530))) ,v129);v150=1;end end else v81.Visible=false;end if _G.ESP_Tracers then v82.From=Vector2.new(v6.           
+  ViewportSize.X/2 ,v6.ViewportSize.Y);v82.To=Vector2.new(v128,v129 + v126 );v82.Color=v130;v82.Visible=true;else v82.Visible=false;end if (v120 and _G.ESP_Health) then    
+  local v157=1271 -(945 + 326) ;local v158;while true do if (0==v157) then local v188=0;while true do if (v188==0) then v158=math.clamp(v120.Health/v120.MaxHealth ,0 -0 ,1 
+   + 0 );v83.From=Vector2.new((v128-(v127/2)) -(706 -(271 + 429)) ,v129 + v126 );v188=1;end if (v188==1) then v157=1;break;end end end if (v157==1) then v83.To=Vector2.new 
+  ((v128-(v127/2)) -6 ,(v129 + v126) -(v126 * v158) );v83.Color=Color3.fromRGB(255 * ((1 + 0) -v158) ,(1755 -(1408 + 92)) * v158 ,0);v157=2;end if (v157==(1088 -(461 + 625 
+  ))) then v83.Visible=true;break;end end else v83.Visible=false;end if _G.ESP_Name then v84.Text=v79.Name;v84.Position=Vector2.new(v128,v129 + v126 + (1298 -(993 + 295))  
+  );v84.Color=v130;v84.Visible=true;else v84.Visible=false;end if _G.ESP_Skeleton then for v170,v171 in ipairs(v43) do local v172=v79.Character:FindFirstChild(v171[1 + 0 
+   ]);local v173=v79.Character:FindFirstChild(v171[2]);if (v172 and v173) then local v192=1171 -(418 + 753) ;local v193;local v194;local v195;local v196;local v197;while 
+   true do if (v192==(1 + 1)) then v197=nil;while true do if ((0 + 0)==v193) then local v228=0 + 0 ;while true do if (v228==0) then v194,v195=v6:WorldToViewportPoint(    
+    v172.Position);v196,v197=v6:WorldToViewportPoint(v173.Position);v228=1 + 0 ;end if (1==v228) then v193=530 -(406 + 123) ;break;end end end if (v193==(1770 -(1749 +   
+    20))) then if (v195 and v197) then v85[v170].From=Vector2.new(v194.X,v194.Y);v85[v170].To=Vector2.new(v196.X,v196.Y);v85[v170].Color=v130;v85[v170].Visible=true;else 
+     v85[v170].Visible=false;end break;end end break;end if (v192==(1 + 0)) then v195=nil;v196=nil;v192=1324 -(1249 + 73) ;end if (v192==(0 + 0)) then v193=1145 -(466 +  
+    679) ;v194=nil;v192=2 -1 ;end end else v85[v170].Visible=false;end end else for v174,v175 in v85 do v175.Visible=false;end end end);break;end if (v80==(2 -1)) then   
+      local v111=1900 -(106 + 1794) ;while true do if (v111==1) then v82.Thickness=1.5 + 0 ;v80=2;break;end if (v111==(0 + 0)) then v81.Filled=false;v82=Drawing.new(   
+      "Line");v111=2 -1 ;end end end if (v80==(5 -3)) then local v112=0;while true do if (v112==(115 -(4 + 110))) then v84=Drawing.new("Text");v80=3;break;end if ((584 
+       -(57 + 527))==v112) then v83=Drawing.new("Line");v83.Thickness=1430 -(41 + 1386) ;v112=104 -(17 + 86) ;end end end if (0==v80) then local v113=0 + 0 ;while true 
+         do if (v113==0) then if ((v79==v5) or v44[v79]) then return;end v81=Drawing.new("Square");v113=1 -0 ;end if (v113==1) then v81.Thickness=2;v80=1;break;end end 
+         end if (v80==4) then v85={};for v131=1, #v43 do local v132=0 -0 ;while true do if (v132==0) then v85[v131]=Drawing.new("Line");v85[v131].Thickness=1.5;break;  
+        end end end v44[v79]={box=v81,tracer=v82,healthBar=v83,nameText=v84,skeleton=v85};v80=171 -(122 + 44) ;end if (v80==(5 -2)) then v84.Size=14;v84.Center=true;   
+          v84.Outline=true;v80=12 -8 ;end end end for v86,v87 in ipairs(v2:GetPlayers()) do v45(v87);end v2.PlayerAdded:Connect(v45);v2.PlayerRemoving:Connect(       
+            function(v88) if v44[v88] then v44[v88]=nil;end end);local v46=v26:CreateTab("Player 🏃‍♂️");local v47=false;local v48=1 + 0 ;v46:CreateToggle({Name=     
+              "Enable CFrame Speed",CurrentValue=false,Callback=function(v89) v47=v89;end});v46:CreateSlider({Name="CFrame Speed",Range={1 -0 ,95 -(30 + 35) },       
+                Increment=1 + 0 ,CurrentValue=1258 -(1043 + 214) ,Callback=function(v90) v48=v90;end});v46:CreateToggle({Name="Enable Jump Power",CurrentValue=false, 
+                  Callback=function(v91) if (v5.Character and v5.Character:FindFirstChild("Humanoid")) then v5.Character.Humanoid.JumpPower=(v91 and (567 -417)) or 
+                       (1262 -(323 + 889)) ;end end});v46:CreateToggle({Name="Walk Fling",CurrentValue=false,Callback=function(v92) local v93=0 -0 ;while true do   
+                                  if (v93==(580 -(361 + 219))) then v21=v92;if v92 then local v137=0;local v138;while true do if (v137==(320 -(53 + 267))) then     
+                                      v138=0;while true do if ((1 + 0)==v138) then v23=v1.Stepped:Connect(function() if v5.Character then for v229,v230 in pairs(v5 
+                                      .Character:GetDescendants()) do if v230:IsA("BasePart") then          v230.CanCollide=false;end end end end);v22=v1.Heartbeat 
+                                      :Connect(function() if (v5.Character and v5.Character:                FindFirstChild("HumanoidRootPart")) then local v221=  
+                                      v5.Character.HumanoidRootPart;local v222=v221.Velocity;v221.          Velocity=Vector3.new(v222.X * (463 -(15 + 398)) ,     
+                                      10000,v222.Z * (1032 -(18 + 964)) );v1.RenderStepped:Wait();          v221.Velocity=v222;end end);break;end if (v138==(0 -0 
+                                      )) then if v22 then v22:Disconnect();end if v23 then v23:               Disconnect();end v138=1 + 0 ;end end break;end end  
+                                      else local v139=0 + 0 ;local v140;while true do if (v139==(             850 -(20 + 830))) then v140=0 + 0 ;while true do if 
+                                       ((126 -(116 + 10))==v140) then if v22 then local v216=0;               while true do if (v216==(0 + 0)) then v22:        
+                                        Disconnect();v22=nil;break;end end end if v23 then local              v217=0;local v218;while true do if (v217==0) then 
+                                         v218=738 -(542 + 196) ;while true do if (v218==(0 -0))                 then v23:Disconnect();v23=nil;break;end end     
+                                        break;end end end v140=1 + 0 ;end if ((1 + 0)==v140) then               if v5.Character then for v224,v225 in pairs(  
+                                        v5.Character:GetDescendants()) do if v225:IsA("BasePart")                then v225.CanCollide=true;end end end break; 
+                                        end end break;end end end break;end end end});local                       function v49(v94) if (v94 and v94.Parent) 
+                                         then local v102=0 + 0 ;local v103;while true do if (v102                 ==1) then v1.RenderStepped:Wait();v94.    
+                                          Velocity=v103;break;end if (v102==(0 -0)) then v103=v94                   .Velocity;v94.Velocity=Vector3.new(   
+                                          v103.X * (128 -78) ,10000,v103.Z * 50 );v102=1552 -(                        1126 + 425) ;end end end end    
+                                            v46:CreateToggle({Name="Fling All",CurrentValue=                            false,Callback=function(  
+                                            v95) local v96=405 -(118 + 287) ;while true do if                                  (v96==(0 - 
+                                              0)) then v24=v95;if v95 then local v143=1121  
+                                                -(118 + 1003) ;while true do if (v143==(0 
+                                                     -0)) then if v25 then v25:         
+                                                          Disconnect();end v25=v1 
+
+
+.Heartbeat:Connect(function() if (v5.Character and v5.Character:FindFirstChild("HumanoidRootPart")) then v49(v5.Character.HumanoidRootPart);end end);v143=378 -(142 + 235) ;end if (v143==(4 -3)) then task.spawn(function() while v24 and v5.Character and v5.Character:FindFirstChild("HumanoidRootPart")  do local v204=0 + 0 ;local v205;while true do if (v204==0) then v205=v5.Character.HumanoidRootPart;for v226,v227 in pairs(v2:GetPlayers()) do if  not v24 then break;end if ((v227~=v5) and v227.Character and v227.Character:FindFirstChild("HumanoidRootPart")) then local v232=977 -(553 + 424) ;local v233;while true do if (v232==(1 -0)) then v49(v233);task.wait(0.2);break;end if (v232==0) then v233=v227.Character.HumanoidRootPart;v205.CFrame=v233.CFrame;v232=1 + 0 ;end end end end v204=1 + 0 ;end if (v204==1) then task.wait(0.1 + 0 );break;end end end end);break;end end elseif v25 then local v179=0;while true do if (v179==(0 + 0)) then v25:Disconnect();v25=nil;break;end end end break;end end end});v1.RenderStepped:Connect(function() if (v47 and v5.Character and v5.Character:FindFirstChild("HumanoidRootPart")) then local v104=0 + 0 ;local v105;while true do if (v104==(0 -0)) then v105=v5.Character.Humanoid.MoveDirection;if (v105.Magnitude>(0 -0)) then v5.Character.HumanoidRootPart.CFrame+=(v105 * v48 * (0.2 -0)) end break;end end end end);local v50=v26:CreateTab("Misc ⚙️");v50:CreateButton({Name="Infinite Yield",Callback=function() loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))();end});task.wait(1 + 0 );setclipboard("discord.gg/e6f8pc6k");v0:Notify({Title="Copied!",Content="Discord link copied to clipboard.",Duration=19 -15 });local v51=false;v50:CreateToggle({Name="Day Time",CurrentValue=false,Flag="DayTime",Callback=function(v97) local v98=753 -(239 + 514) ;while true do if (v98==(0 + 0)) then v51=v97;if v97 then v0:Notify({Title="Day Time",Content="Daytime forced!",Duration=1333 -(797 + 532) });end break;end end end});v1.RenderStepped:Connect(function() if v51 then game:GetService("Lighting").ClockTime=9 + 3 ;end end);v0:Notify({Title="Loaded",Content="Full Aimbot + ESP + Player Mods + Fling All (with self Walk Fling) Loaded",Duration=2 + 2 });
